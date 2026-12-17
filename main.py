@@ -10,8 +10,6 @@ class TestUrbanRoutes:
         else:
             print("Não foi possível conectar ao Urban Routes. Verifique se o servidor está ligado e ainda em execução")
 
-        # test_set_route, test_select_plan, test_fill_phone_number, test_fill_card, test_comment_for_driver, test_order_blanket_and_handkerchiefs, test_order_2_ice_creams e test_car_search_model_appears
-
     def test_set_route(self):
         # Adicionar em S8
         print("função criada para definir a rota")
@@ -39,10 +37,11 @@ class TestUrbanRoutes:
 
     def test_order_blanket_and_handkerchiefs(self):
         # Adicionar em S8
-        print("funcao criada para pedir cobertor e lencos")
+        print("funçao criada para pedir cobertor e lenços")
         pass
 
     def test_order_2_ice_creams(self):
+        print("função criada para pedir 2 sorvetes")
         for _ in range(2):
             # Adicionar em S8
             pass
