@@ -22,12 +22,12 @@ class TestUrbanRoutes:
 
     def test_fill_phone_number(self):
         # Adicionar em S8
-        print("função criada para numero de telefone")
+        print("função criada para número de telefone")
         pass
 
     def test_fill_card(self):
         # Adicionar em S8
-        print("função criada para o cartao")
+        print("função criada para o cartão")
         pass
 
     def test_comment_for_driver(self):
@@ -37,7 +37,7 @@ class TestUrbanRoutes:
 
     def test_order_blanket_and_handkerchiefs(self):
         # Adicionar em S8
-        print("funçao criada para pedir cobertor e lenços")
+        print("função criada para pedir cobertor e lenços")
         pass
 
     def test_order_2_ice_creams(self):
@@ -48,5 +48,5 @@ class TestUrbanRoutes:
 
     def test_car_search_model_appears(self):
         # Adicionar em S8
-        print("funçao criada para busca de carro aparece")
+        print("função criada para busca de carro aparece")
         pass
